@@ -1,0 +1,5 @@
+Martillo de Acero|45
+Caja de Clavos|120
+Taladro Percutor|15
+Cinta Aislar|80
+Foco LED 12W|65
